@@ -1,0 +1,17 @@
+[project]
+name = "addressbook"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "FayeOk", email = "22251347@bjtu.edu.cn" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+addressbook = "addressbook:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
